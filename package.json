@@ -1,0 +1,16 @@
+{
+  "name": "linguachat-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root scripts untuk menjalankan LinguaChat server (Express + Socket.io) dan client (Next.js 14)",
+  "scripts": {
+    "install:server": "npm --prefix server install",
+    "install:client": "npm --prefix client install",
+    "install:all": "npm run install:server && npm run install:client",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client start"
+  }
+}
